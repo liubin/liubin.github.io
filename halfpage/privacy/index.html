@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <!-- include head -->
+    
+
+<meta charset="utf-8">
+<title>隐私政策 - 人间指南</title>
+<meta name="author" content="bin liu">
+<meta name="description"
+      content="概述 「半页」是一款本地优先的日记应用。你的日记正文、标签、图片等个人内容默认只保存在当前设备的本地数据库中，不会上传给开发者或任何第三方内容服务器。本政策说明应用可能涉及的数据处理方式。 日记内容与存储 日记正文为纯文本，连同日期、农历、天气、标签与图片附件保存在设备本地。当你主动开启 &hellip;">
+
+
+<!-- http://t.co/dKP3o1e -->
+<meta name="HandheldFriendly" content="True">
+<meta name="MobileOptimized" content="320">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="canonical" href="http://liubin.org/halfpage/privacy">
+<link href="/favicon.ico" rel="icon">
+<link href="/stylesheets/screen.css"
+      media="screen, projection"
+      rel="stylesheet"
+      type="text/css">
+<link href="/atom.xml"
+      rel="alternate"
+      title="人间指南"
+      type="application/atom+xml">
+
+
+
+
+<script src="/javascripts/modernizr-2.0.js" type="text/javascript"></script>
+<script src="/javascripts/ender.js" type="text/javascript"></script>
+<script src="/javascripts/octopress.js" type="text/javascript"></script>
+
+
+<script type="text/javascript">
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-5658682']);
+  _gaq.push(['_trackPageview']);  
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') +
+      '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+</script>
+
+
+
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "//hm.baidu.com/hm.js?3ff1a0a2cfe6655d0058381167b966a9";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+
+
+    <!-- /include -->
+  </head>
+  <body>
+    <div id="wrapper">
+
+      <header role="banner" class="site_metas">
+	<!-- include header -->
+	
+<hgroup>
+  <h1><a href="/">人间指南</a></h1>
+  
+  <h2>一个软件工程师的自言自语</h2>
+  
+</hgroup>
+
+	<!-- /include -->
+        <!-- include social_service_links -->
+	
+<div id="social-links">
+  <ul>
+    
+    <li id="social-links-github">
+      <a title="GitHub" href="https://github.com/liubin">github</a>
+    </li>
+    
+    
+    <li id="social-links-twitter">
+      <a title="twitter" href="http://twitter.com/liubuneng">twitter</a>
+    </li>
+    
+    
+    <li id="social-links-feed">
+      <a title="feed" href="http://liubin.org/atom.xml">feed</a>
+    </li>
+  </ul>
+</div>
+
+
+        <!-- /include -->
+      </header>
+
+      <div id="content">
+	<!-- content -->
+	<div id="page">
+  <h2>概述</h2>
+
+<p>「半页」是一款本地优先的日记应用。你的日记正文、标签、图片等个人内容默认只保存在当前设备的本地数据库中，不会上传给开发者或任何第三方内容服务器。本政策说明应用可能涉及的数据处理方式。</p>
+
+<h2>日记内容与存储</h2>
+
+<p>日记正文为纯文本，连同日期、农历、天气、标签与图片附件保存在设备本地。当你主动开启 iCloud 同步（需使用支持 CloudKit 的正式签名版本）后，数据会通过 Apple CloudKit 私有数据库同步到你自己的 iCloud 账户；该私有数据库仅关联你的 Apple ID，开发者无法读取。你可以在系统「设置 - Apple 账户 - iCloud」中管理或删除这些数据。</p>
+
+<h2>天气与位置信息</h2>
+
+<p>写当天日记时，应用会尝试自动带入天气：优先使用 Apple WeatherKit，未开通该能力时自动改用 Open-Meteo 天气服务。天气查询需要大致位置：若你授权定位，应用使用设备坐标；若你手动指定城市，则使用你输入的城市及其坐标。位置信息或坐标仅用于获取天气快照，不会写入日记正文，也不会用于广告或用户追踪。使用 Open-Meteo 时，请求会向 api.open-meteo.com 发送约 4 位小数精度的经纬度与所查日期；使用 WeatherKit 时，坐标由 Apple 处理。你也可以随时在系统设置中关闭定位权限，或仅手工填写天气文字。</p>
+
+<h2>导出与分享</h2>
+
+<p>应用提供「导出全部日记」功能，仅在你主动点击后把日记与图片打包为纯文本、图片和 JSON 索引文件，并通过系统分享面板交由你选择保存位置。应用不会自动上传这些文件。</p>
+
+<h2>应用设置与诊断</h2>
+
+<p>应用使用系统 UserDefaults 保存少量偏好设置（如是否询问过定位权限、是否尝试开启 iCloud 同步、手动指定的天气城市与坐标）。应用不含第三方广告、统计分析或崩溃上报 SDK，不使用数据追踪，也不向第三方出售或共享个人信息。</p>
+
+<h2>政策更新与联系</h2>
+
+<p>如未来增加订阅、云端同步或其他涉及数据处理的功能，本政策会同步更新并在应用内展示。如有疑问，可通过 liubin.org 联系开发者。在线版本：<a href="https://liubin.org/halfpage/privacy">https://liubin.org/halfpage/privacy</a></p>
+
+</div>
+
+	<!-- /content -->
+      </div>
+
+      <footer role="contentinfo">
+	<!-- include footer -->
+	<p>
+  Copyright &copy; 2026 - bin liu -
+  <span>
+    <a title="About" href="/about">About me</a>
+  </span>
+  -
+  <span class="credit">Powered by <a href="http://octopress.org">Octopress</a></span> 
+</p>
+
+	<!-- /include -->
+      </footer>
+      
+      <!-- include after_footer -->
+      
+
+
+
+<div id="fb-root"></div>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) {return;}
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/en_US/all.js#appId=212934732101925&xfbml=1";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>
+
+
+
+
+
+  <script type="text/javascript">
+    (function(){
+      var twitterWidgets = document.createElement('script');
+      twitterWidgets.type = 'text/javascript';
+      twitterWidgets.async = true;
+      twitterWidgets.src = 'http://platform.twitter.com/widgets.js';
+      document.getElementsByTagName('head')[0].appendChild(twitterWidgets);
+    })();
+  </script>
+
+
+
+
+      <!-- /include -->
+
+    </div>
+  </body>
+</html>
